@@ -1,9 +1,13 @@
-[tool.poetry]
+[project]
 name = "polyarch-synergy-backend"
 version = "0.1.0"
 description = "Polyarch Synergy Backend - Multi-Leader AI Decision System"
-authors = ["Your Name <your-email@example.com>"]
+authors = [{ name = "Your Name", email = "your-email@example.com" }]
 readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.poetry]
+package-mode = false
 
 [tool.poetry.dependencies]
 python = "^3.11"
@@ -11,7 +15,7 @@ fastapi = "^0.109.0"
 uvicorn = {extras = ["standard"], version = "^0.27.0"}
 sqlalchemy = {extras = ["asyncio"], version = "^2.0.25"}
 alembic = "^1.13.1"
-asyncpg = "^0.29.0"
+asyncpg = "^0.30.0"
 aiosqlite = "^0.19.0"
 pydantic = {extras = ["email"], version = "^2.5.3"}
 pydantic-settings = "^2.1.0"

@@ -26,8 +26,7 @@ ENV/
 env/
 .venv
 
-# Poetry
-poetry.lock
+# Poetry (keep poetry.lock for reproducible builds)
 
 # Environment Variables
 .env
