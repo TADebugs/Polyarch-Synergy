@@ -43,6 +43,53 @@
 
 ---
 
+### Role: Frontend Developer
+
+**What I Built**:
+- Complete React + TypeScript + Vite setup
+- Chat interface components (ChatInterface, MessageBubble, MessageInput, MessageList, StreamingMessage)
+- Layout system (Header, MainLayout, ModeSwitch, Sidebar)
+- UI component library using shadcn/ui (avatar, badge, button, card, dialog, input, progress, scroll-area, separator, skeleton, textarea)
+- State management with Zustand (chatStore, modeStore, uiStore)
+- API integration layer (services/api.ts, services/websocket.ts)
+- Custom hooks (useChat, useCouncil, useOptimizer, useWebSocket, useStreamingResponse)
+- TypeScript types for API contracts (chat, council, optimizer)
+
+**Current State** (as of Jan 2025):
+- Core chat UI: **Complete and functional**
+- Mode switching (Council/Optimizer): **Working**
+- WebSocket streaming: **Integrated**
+- Council visualization: **Not started** - needs React Flow implementation
+- Optimizer visualization: **Not started** - needs Recharts implementation
+
+**When Resuming Work**:
+1. Run `cd frontend && pnpm install && pnpm run dev`
+2. Frontend runs at `http://localhost:5175/` (or next available port)
+3. Ensure backend is running at `http://localhost:8000`
+4. Check for TypeScript errors: `pnpm tsc --noEmit`
+
+**Key Files I Created**:
+- `frontend/src/components/chat/` - Chat UI components
+- `frontend/src/components/layout/` - App layout and navigation
+- `frontend/src/components/ui/` - Reusable UI primitives (shadcn)
+- `frontend/src/hooks/` - Custom React hooks for data fetching
+- `frontend/src/stores/` - Zustand state stores
+- `frontend/src/services/` - API client and WebSocket handler
+- `frontend/src/types/` - TypeScript interfaces matching backend schemas
+
+**Pending Tasks**:
+- [ ] Council visualization with React Flow (agent nodes, deliberation rounds, consensus flow)
+- [ ] Optimizer visualization with Recharts (task routing graph, model usage, timing)
+- [ ] Error handling improvements
+- [ ] Loading states and skeletons
+- [ ] Mobile responsive design
+
+**Known Issues**:
+- Some Gemini API issues on backend affecting optimizer mode
+- CORS configured for ports 5173-5176
+
+---
+
 ## Project Overview
 Polyarch Synergy is a dual-mode AI system that operates as either:
 1. **Council Mode**: Anonymous AI agents debate and reach consensus with transparent decision-making

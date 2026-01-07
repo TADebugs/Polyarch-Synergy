@@ -1,36 +1,169 @@
+<div align="center">
+
 # Polyarch Synergy
 
-**Multiple Leaders, Combined Intelligence**
+### *Multiple Leaders, Combined Intelligence*
 
-A dual-mode AI system featuring anonymous council decision-making and multi-model task orchestration with full transparency into AI reasoning.
+**Compare all leading AI models. Get the most accurate, agreed-upon answer through anonymous deliberation.**
 
-![Polyarch Synergy Interface](docs/screenshot.png)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://python.org)
+[![React 18](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://react.dev)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 
-## Overview
+[Features](#-key-features) • [How It Works](#-how-it-works) • [Quick Start](#-quick-start) • [Tech Stack](#-tech-stack)
 
-Polyarch Synergy operates in two modes:
+</div>
 
-1. **Council Mode**: Multiple AI models debate your question anonymously, with a leader synthesizing the best arguments into a consensus decision. Full transparency into each agent's reasoning.
+---
 
-2. **Optimizer Mode**: Your task is intelligently decomposed and routed to the best-suited AI models based on their strengths. See exactly which model handled what and why.
+## The Problem
 
-## Features
+When you ask a single AI model a question, you get **one perspective**. But what if that perspective is biased, incomplete, or simply wrong?
 
-- **Transparent AI Decision-Making**: See how AI models reason, debate, and reach conclusions
-- **Multi-Model Orchestration**: Leverage Claude, GPT-4, and Gemini together
-- **Real-time Streaming**: Watch responses generate in real-time via WebSocket
-- **Dark/Light Theme**: Automatically adapts to your system preference
-- **Conversation History**: Persistent storage of all conversations
-- **Cost Tracking**: Monitor API usage and costs per request
+Different AI models have different strengths, training data, and reasoning styles. **Claude** excels at analysis and nuance. **GPT-4** brings creativity and breadth. **Gemini** offers fresh perspectives with vast context.
 
-## Quick Start
+*What if you could harness them all—and let them debate to find the truth?*
+
+---
+
+## The Solution
+
+**Polyarch Synergy** pits multiple AI models against each other in an **anonymous council**. No model knows which other models it's debating. They focus purely on the quality of arguments—not reputation.
+
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│    YOUR QUESTION                                                            │
+│         │                                                                   │
+│         ▼                                                                   │
+│    ┌─────────────────────────────────────────────────────────┐              │
+│    │              🏛️  ANONYMOUS COUNCIL                       │              │
+│    │                                                         │              │
+│    │   ┌─────────┐   ┌─────────┐   ┌─────────┐              │              │
+│    │   │ Agent A │   │ Agent B │   │ Agent C │   ...        │              │
+│    │   │(Claude) │   │ (GPT-4) │   │(Gemini) │              │              │
+│    │   └────┬────┘   └────┬────┘   └────┬────┘              │              │
+│    │        │             │             │                    │              │
+│    │        └─────────────┼─────────────┘                    │              │
+│    │                      ▼                                  │              │
+│    │              ┌──────────────┐                           │              │
+│    │              │   DEBATE &   │                           │              │
+│    │              │  DELIBERATE  │  ← Models can't see       │              │
+│    │              │   (Rounds)   │    who said what          │              │
+│    │              └──────┬───────┘                           │              │
+│    │                     │                                   │              │
+│    │                     ▼                                   │              │
+│    │              ┌──────────────┐                           │              │
+│    │              │    LEADER    │  ← Evaluates arguments    │              │
+│    │              │  SYNTHESIS   │    by merit, not source   │              │
+│    │              └──────────────┘                           │              │
+│    └─────────────────────────────────────────────────────────┘              │
+│                          │                                                  │
+│                          ▼                                                  │
+│                 ╔════════════════════╗                                      │
+│                 ║   BEST ANSWER      ║  ← Consensus-driven,                 │
+│                 ║   + Full Reasoning ║    transparent process               │
+│                 ╚════════════════════╝                                      │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## ✨ Key Features
+
+### 🏛️ Council Mode — Anonymous AI Deliberation
+
+| Step | What Happens |
+|------|--------------|
+| **1. Question** | You ask any question or present a problem |
+| **2. Anonymous Debate** | Multiple AI models (Claude, GPT-4, Gemini) respond anonymously |
+| **3. Deliberation Rounds** | Models see each other's arguments (not identities) and refine their positions |
+| **4. Leader Synthesis** | An impartial leader AI evaluates all arguments by quality alone |
+| **5. Consensus Answer** | You receive the most accurate, well-reasoned answer with full transparency |
+
+**Why anonymity matters:**
+- No bias toward "famous" models
+- Arguments judged purely on merit
+- Minority opinions are preserved
+- You see the complete reasoning chain
+
+### ⚡ Optimizer Mode — Smart Task Routing
+
+For complex tasks, Polyarch analyzes what you need and routes each subtask to the best-suited model:
+
+```
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│  YOUR TASK: "Build a landing page with animations"          │
+│                                                              │
+│         │                                                    │
+│         ▼                                                    │
+│  ┌─────────────────┐                                         │
+│  │  TASK ANALYZER  │  ← Breaks down your request             │
+│  └────────┬────────┘                                         │
+│           │                                                  │
+│           ▼                                                  │
+│  ┌────────────────────────────────────────────────────┐      │
+│  │              INTELLIGENT ROUTING                    │      │
+│  │                                                     │      │
+│  │  ┌─────────────┐  ┌─────────────┐  ┌────────────┐  │      │
+│  │  │   Claude    │  │   GPT-4     │  │   Gemini   │  │      │
+│  │  │  ─────────  │  │  ─────────  │  │  ────────  │  │      │
+│  │  │  Structure  │  │  Creative   │  │  Technical │  │      │
+│  │  │  & Logic    │  │  Copy       │  │  Details   │  │      │
+│  │  └──────┬──────┘  └──────┬──────┘  └─────┬──────┘  │      │
+│  │         │                │               │         │      │
+│  └─────────┼────────────────┼───────────────┼─────────┘      │
+│            │                │               │                │
+│            └────────────────┼───────────────┘                │
+│                             ▼                                │
+│                    ┌────────────────┐                        │
+│                    │   SYNTHESIZE   │                        │
+│                    │    RESULTS     │                        │
+│                    └────────────────┘                        │
+│                             │                                │
+│                             ▼                                │
+│                    ╔════════════════╗                        │
+│                    ║  FINAL OUTPUT  ║                        │
+│                    ╚════════════════╝                        │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### 🔍 Full Transparency
+
+Unlike black-box AI systems, Polyarch shows you **everything**:
+
+- 👁️ See each model's individual response
+- 💬 Watch the debate unfold round by round
+- 📊 View consensus scores and agreement levels
+- 🎯 Understand why the final answer was chosen
+- 💰 Track token usage and costs per request
+
+---
+
+## 🤖 Supported AI Models
+
+| Model | Provider | Strengths | Used For |
+|-------|----------|-----------|----------|
+| **Claude Sonnet 4** | Anthropic | Deep reasoning, nuanced analysis | Council Leader, Complex tasks |
+| **Claude Haiku 3.5** | Anthropic | Speed, efficiency | Quick synthesis |
+| **GPT-4o** | OpenAI | Creativity, broad knowledge | Creative tasks, Council Agent |
+| **GPT-4o-mini** | OpenAI | Fast, cost-effective | Task analysis, verification |
+| **Gemini 1.5 Pro** | Google | Long context, multimodal | Analysis, pragmatic perspective |
+| **Gemini 1.5 Flash** | Google | Speed, efficiency | Quick tasks |
+
+---
+
+## 🚀 Quick Start
 
 ### Prerequisites
 
 - Python 3.11+
-- Node.js 20+
-- pnpm
-- Docker (for PostgreSQL and Redis)
+- Node.js 20+ & pnpm
+- API keys for: Anthropic, OpenAI, Google AI
 
 ### Installation
 
@@ -39,154 +172,171 @@ Polyarch Synergy operates in two modes:
 git clone https://github.com/yourusername/polyarch-synergy.git
 cd polyarch-synergy
 
-# Install backend dependencies
+# Backend setup
 cd backend
 poetry install
 cp .env.example .env
-# Add your API keys to .env (ANTHROPIC_API_KEY, OPENAI_API_KEY, GOOGLE_API_KEY)
-cd ..
+# Edit .env with your API keys:
+#   ANTHROPIC_API_KEY=sk-ant-...
+#   OPENAI_API_KEY=sk-...
+#   GOOGLE_API_KEY=...
 
-# Install frontend dependencies
+# Run database migrations
+poetry run alembic upgrade head
+
+# Start backend server
+poetry run uvicorn app.main:app --reload
+```
+
+```bash
+# In a new terminal - Frontend setup
 cd frontend
 pnpm install
-cp .env.example .env
-cd ..
-
-# Start infrastructure (PostgreSQL, Redis)
-docker-compose up -d
-
-# Start backend (in one terminal)
-cd backend
-poetry run uvicorn app.main:app --reload
-
-# Start frontend (in another terminal)
-cd frontend
 pnpm dev
 ```
 
-Open http://localhost:5173 in your browser.
+Open **http://localhost:5173** in your browser.
 
-## Tech Stack
+---
+
+## 🛠️ Tech Stack
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Backend
-- **Framework**: FastAPI (async)
-- **Database**: PostgreSQL with SQLAlchemy 2.0
-- **Cache**: Redis
-- **AI Clients**: Anthropic, OpenAI, Google Generative AI
+- **FastAPI** — Async Python framework
+- **SQLAlchemy 2.0** — Async ORM
+- **Alembic** — Database migrations
+- **WebSocket** — Real-time streaming
+
+</td>
+<td width="50%" valign="top">
 
 ### Frontend
-- **Framework**: React 18 + TypeScript
-- **Build**: Vite 5
-- **Styling**: TailwindCSS
-- **State**: Zustand
-- **API**: Axios + TanStack Query
+- **React 18** + TypeScript
+- **Vite 5** — Lightning-fast builds
+- **TailwindCSS** — Utility-first styling
+- **Zustand** — State management
+- **React Flow** — Visualization graphs
 
-## Project Structure
+</td>
+</tr>
+</table>
+
+---
+
+## 📁 Project Structure
 
 ```
 polyarch-synergy/
 ├── backend/
-│   ├── app/
-│   │   ├── main.py              # FastAPI application
-│   │   ├── config.py            # Configuration
-│   │   ├── database.py          # Database setup
-│   │   ├── models/              # SQLAlchemy models
-│   │   ├── schemas/             # Pydantic schemas
-│   │   ├── api/                 # API routes
-│   │   └── services/            # Business logic
-│   │       ├── ai_clients/      # AI provider integrations
-│   │       ├── council/         # Council mode logic
-│   │       └── optimizer/       # Optimizer mode logic
-│   └── pyproject.toml
+│   └── app/
+│       ├── services/
+│       │   ├── ai_clients/     # Claude, GPT-4, Gemini wrappers
+│       │   ├── council/        # Anonymous deliberation logic
+│       │   └── optimizer/      # Smart task routing
+│       ├── api/                # REST + WebSocket endpoints
+│       ├── models/             # Database models
+│       └── schemas/            # API contracts
+│
 ├── frontend/
-│   ├── src/
-│   │   ├── components/          # React components
-│   │   │   ├── chat/            # Chat interface
-│   │   │   ├── council/         # Council visualization
-│   │   │   ├── optimizer/       # Optimizer visualization
-│   │   │   ├── layout/          # Layout components
-│   │   │   └── ui/              # Base UI components
-│   │   ├── hooks/               # Custom hooks
-│   │   ├── services/            # API & WebSocket clients
-│   │   ├── stores/              # Zustand stores
-│   │   └── types/               # TypeScript types
-│   └── package.json
-├── docker-compose.yml
-└── README.md
+│   └── src/
+│       ├── components/
+│       │   ├── chat/           # Chat interface
+│       │   ├── council/        # Council visualization
+│       │   └── optimizer/      # Routing visualization
+│       ├── hooks/              # React hooks
+│       ├── stores/             # Zustand state
+│       └── services/           # API client
+│
+└── docker-compose.yml
 ```
 
-## API Endpoints
+---
 
-### Chat
-- `POST /api/v1/chat/message` - Send a message
-- `GET /api/v1/chat/conversations` - List conversations
-- `GET /api/v1/chat/conversations/{id}` - Get conversation
-- `DELETE /api/v1/chat/conversations/{id}` - Delete conversation
-- `WS /api/v1/chat/stream` - WebSocket for streaming
+## 🔌 API Endpoints
 
-### Council
-- `POST /api/v1/council/execute` - Execute council deliberation
-- `GET /api/v1/council/decision/{id}` - Get decision details
-- `GET /api/v1/council/history/{conversation_id}` - Get council history
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/api/v1/council/execute` | POST | Run anonymous council deliberation |
+| `/api/v1/optimizer/execute` | POST | Run smart task routing |
+| `/api/v1/chat/conversations` | GET | List all conversations |
+| `/api/v1/ws/stream/{id}` | WS | Real-time response streaming |
+| `/health` | GET | Health check |
 
-### Optimizer
-- `POST /api/v1/optimizer/execute` - Execute optimized task
-- `GET /api/v1/optimizer/routing/{id}` - Get routing details
-- `GET /api/v1/optimizer/analytics` - Get usage analytics
+Full API docs at: **http://localhost:8000/docs**
 
-## Environment Variables
+---
 
-### Backend (.env)
-```bash
-DATABASE_URL=postgresql+asyncpg://user:password@localhost:5432/polyarch
-REDIS_URL=redis://localhost:6379
-ANTHROPIC_API_KEY=sk-ant-xxx
-OPENAI_API_KEY=sk-xxx
-GOOGLE_API_KEY=xxx
-SECRET_KEY=your-secret-key
+## 📊 How Council Consensus Works
+
+```
+Round 1: Initial Responses
+├── Agent A (Claude):    "I believe X because..."
+├── Agent B (GPT-4):     "The answer is Y since..."
+└── Agent C (Gemini):    "Consider Z, which..."
+
+Round 2: Deliberation (agents see anonymized responses)
+├── Agent A:  "Responding to Agent 2's point..."
+├── Agent B:  "I agree with Agent 1 on..."
+└── Agent C:  "Both agents overlook..."
+
+Round 3: Convergence
+├── Consensus Score: 0.85 (high agreement)
+├── Leader evaluates all arguments
+└── Synthesizes best reasoning
+
+Final Output:
+├── ✅ Consensus answer with citations
+├── 📝 Full deliberation transcript
+├── 📊 Agreement metrics
+└── 🎯 Confidence score
 ```
 
-### Frontend (.env)
-```bash
-VITE_API_URL=http://localhost:8000
-VITE_WS_URL=ws://localhost:8000
-```
+---
 
-## Development Status
+## 🗺️ Roadmap
 
-### Completed
-- [x] Backend infrastructure (FastAPI, database models, config)
-- [x] Frontend chat interface with streaming
-- [x] Mode switching (Council/Optimizer)
-- [x] Conversation management
-- [x] WebSocket with auto-reconnect
-- [x] System theme support
-
-### In Progress
-- [ ] Council visualization components
-- [ ] Optimizer visualization components
-- [ ] AI client integrations
-- [ ] Council deliberation logic
-- [ ] Task routing logic
-
-### Planned
+- [x] Backend infrastructure
+- [x] Multi-model AI clients
+- [x] Council deliberation logic
+- [x] Optimizer task routing
+- [x] Chat interface with streaming
+- [ ] Council visualization (React Flow)
+- [ ] Optimizer visualization (Recharts)
 - [ ] User authentication
-- [ ] Rate limiting
 - [ ] Analytics dashboard
-- [ ] Export/download transcripts
+- [ ] Prompt engineering service
 
-## Contributing
+---
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+## 🤝 Contributing
 
-## License
+Contributions welcome! Please read our contributing guidelines before submitting PRs.
 
-MIT License - see LICENSE file for details.
+1. Fork the repo
+2. Create a feature branch
+3. Make your changes
+4. Submit a PR
 
-## Acknowledgments
+---
 
-- Name origin: *Polyarch* (Greek: πολύ "many" + ἄρχων "ruler/leader") - Multiple leaders working in synergy
+## 📄 License
+
+MIT License — see [LICENSE](LICENSE) for details.
+
+---
+
+<div align="center">
+
+**Polyarch** — *Greek: πολύ "many" + ἄρχων "ruler/leader"*
+
+*Multiple leaders working in synergy to produce intelligence greater than any single model.*
+
+---
+
+Built with curiosity and a belief that **the best answer comes from many perspectives**.
+
+</div>
